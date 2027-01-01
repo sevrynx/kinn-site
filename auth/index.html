@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Fallback for Supabase auth email links (ADR 0012): Android opens
+       https://kinn.klyra.cc/auth in Kinn; the browser shows this page only
+       when the app did not open. No scripts: the link's code stays unread. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Kinn: open this link on your phone</title>
+  <meta name="theme-color" content="#FBFAFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13101F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="/app/favicon.png">
+  <link rel="apple-touch-icon" href="/app/icons/Icon-192.png">
+  <link rel="preload" href="/landing/Nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/landing/style.css">
+</head>
+<body>
+<main class="lost">
+  <img src="/landing/emoji/hopeful.png" alt="" width="88" height="88">
+  <h1>Open this link on your phone</h1>
+  <p class="lead">If Kinn did not open, open the email on the phone where you use Kinn and tap the link there.</p>
+  <p class="lead">If you were confirming your email address, it is now confirmed: you can sign in, in the app or at kinn.klyra.cc/app on a computer.</p>
+  <div class="cta">
+    <a class="btn primary big" href="/app/">Sign in on the web</a>
+    <a class="btn ghost big" href="/android/">Get Kinn for Android</a>
+  </div>
+</main>
+</body>
+</html>
